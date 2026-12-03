@@ -1,9 +1,9 @@
 {
   "summary": {
-    "crawled_at": "2026-12-02T05:35:10.910252+00:00",
+    "crawled_at": "2026-12-03T10:02:03.907500+00:00",
     "base_url": "https://lexairconditioning.com",
     "total_pages": 26,
-    "crawl_duration_seconds": 47.6,
+    "crawl_duration_seconds": 60.0,
     "max_depth": 3,
     "issue_counts": {
       "broken": 1
@@ -45,8 +45,8 @@
       "parent": "https://lexairconditioning.com/",
       "depth": 2,
       "status_code": 200,
-      "title": "Top-Rated Air Conditioning Repair In Dallas-Fort Worth Metro",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Air Conditioning Repair in Dallas-Fort Worth Metro | Same-Day Service Availability | Financing",
+      "title": "Expert Air Conditioning Repair In Dallas-Fort Worth Metro",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Air Conditioning Repair in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee | Financing",
       "canonical": "https://www.lexairconditioning.com/hvac-services/air-conditioning-repair/",
       "has_schema": true,
       "schema_types": [
@@ -76,7 +76,7 @@
       "depth": 2,
       "status_code": 200,
       "title": "Air Conditioning Installation In Dallas-Fort Worth Metro",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Air Conditioning Installation in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee | Upfront",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Air Conditioning Installation in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee |",
       "canonical": "https://www.lexairconditioning.com/hvac-services/air-conditioning-installation/",
       "has_schema": true,
       "schema_types": [
@@ -106,7 +106,7 @@
       "depth": 2,
       "status_code": 200,
       "title": "Best Air Conditioning Maintenance In Dallas-Fort Worth Metro",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Air Conditioning Maintenance in Dallas-Fort Worth Metro | Backed by Local Reviews | Upfront",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Air Conditioning Maintenance in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee |",
       "canonical": "https://www.lexairconditioning.com/hvac-services/air-conditioning-maintenance/",
       "has_schema": true,
       "schema_types": [
@@ -148,7 +148,7 @@
       ],
       "h1_count": 1,
       "h1": "HVAC Services Near Dallas-Fort Worth",
-      "word_count": 1961,
+      "word_count": 2150,
       "outlinks": 7,
       "child_count": 0,
       "inbound_count": 1,
@@ -164,8 +164,8 @@
       "parent": "https://lexairconditioning.com/",
       "depth": 2,
       "status_code": 200,
-      "title": "Local General Heating Repair In Dallas-Fort Worth Metro",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in General Heating Repair in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee | Upfront",
+      "title": "Save On General Heating Repair In Dallas-Fort Worth Metro",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in General Heating Repair in Dallas-Fort Worth Metro | Backed by Local Reviews | Affordable,",
       "canonical": "https://www.lexairconditioning.com/hvac-services/heating-repair/",
       "has_schema": true,
       "schema_types": [
@@ -195,7 +195,7 @@
       "depth": 2,
       "status_code": 200,
       "title": "Heating Installation In The Dallas-Fort Worth Metro Area",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in General Heating Installation in Dallas-Fort Worth Metro | Backed by Local Reviews | Upfront",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in General Heating Installation in Dallas-Fort Worth Metro | Backed by Local Reviews | Financing",
       "canonical": "https://www.lexairconditioning.com/hvac-services/heating-installation/",
       "has_schema": true,
       "schema_types": [
@@ -224,7 +224,7 @@
       "parent": "https://lexairconditioning.com/",
       "depth": 2,
       "status_code": 200,
-      "title": "Save On General Heating Maintenance In Dallas-Fort Worth Metro",
+      "title": "Expert General Heating Maintenance In Dallas-Fort Worth Metro",
       "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in General Heating Maintenance in Dallas-Fort Worth Metro | Same-Day Service Availability |",
       "canonical": "https://www.lexairconditioning.com/hvac-services/heating-maintenance/",
       "has_schema": true,
@@ -254,8 +254,8 @@
       "parent": "https://lexairconditioning.com/",
       "depth": 2,
       "status_code": 200,
-      "title": "Save On Plumbing Repair In Dallas-Fort Worth Metro",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Plumbing Repair in Dallas-Fort Worth Metro | Same-Day Service Availability | Upfront Pricing |",
+      "title": "Best Plumbing Repair In Dallas-Fort Worth Metro",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Plumbing Repair in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee | Financing Available |",
       "canonical": "https://www.lexairconditioning.com/plumbing-services/plumbing-repair/",
       "has_schema": true,
       "schema_types": [
@@ -268,7 +268,7 @@
       ],
       "h1_count": 1,
       "h1": "Plumbing Repair Near Dallas-Fort Worth",
-      "word_count": 2632,
+      "word_count": 2633,
       "outlinks": 8,
       "child_count": 0,
       "inbound_count": 1,
@@ -284,8 +284,8 @@
       "parent": "https://lexairconditioning.com/",
       "depth": 2,
       "status_code": 200,
-      "title": "Local Plumber Installation In Dallas-Fort Worth Metro",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Plumber Installation in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee | Affordable,",
+      "title": "Top-Rated Plumber Installation In Dallas-Fort Worth Metro",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Plumber Installation in Dallas-Fort Worth Metro | Backed by Local Reviews | Affordable,",
       "canonical": "https://www.lexairconditioning.com/plumbing-services/plumbing-installation/",
       "has_schema": true,
       "schema_types": [
@@ -315,7 +315,7 @@
       "depth": 2,
       "status_code": 200,
       "title": "Plumbing Inspection Service In The Dallas-Fort Worth Metro",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Plumbing Inspection Service in Dallas-Fort Worth Metro | Same-Day Service Availability |",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Plumbing Inspection Service in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee | Upfront",
       "canonical": "https://www.lexairconditioning.com/plumbing-services/plumbing-inspection/",
       "has_schema": true,
       "schema_types": [
@@ -357,7 +357,7 @@
       ],
       "h1_count": 1,
       "h1": "Plumbing Services Near Dallas-Fort Worth",
-      "word_count": 1967,
+      "word_count": 2156,
       "outlinks": 7,
       "child_count": 0,
       "inbound_count": 1,
@@ -373,8 +373,8 @@
       "parent": "https://lexairconditioning.com/",
       "depth": 2,
       "status_code": 200,
-      "title": "Local General Electrical Repair In Dallas-Fort Worth Metro",
-      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in General Electrical Repair in Dallas-Fort Worth Metro | Same-Day Service Availability | Upfront",
+      "title": "Best General Electrical Repair In Dallas-Fort Worth Metro",
+      "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in General Electrical Repair in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee | Upfront",
       "canonical": "https://www.lexairconditioning.com/electrical-services/electrical-repair/",
       "has_schema": true,
       "schema_types": [
@@ -403,7 +403,7 @@
       "parent": "https://lexairconditioning.com/",
       "depth": 2,
       "status_code": 200,
-      "title": "Top-Rated Electrical Installation In Dallas-Fort Worth Metro",
+      "title": "Save On Electrical Installation In Dallas-Fort Worth Metro",
       "meta_description": "Lex Cooling, Heating Plumbing & Electrical specializes in Electrical Installation in Dallas-Fort Worth Metro | 100% Satisfaction Guarantee | Upfront",
       "canonical": "https://www.lexairconditioning.com/electrical-services/electrical-installation/",
       "has_schema": true,
@@ -446,7 +446,7 @@
       ],
       "h1_count": 1,
       "h1": "Electrical Services Near Dallas-Fort Worth",
-      "word_count": 1962,
+      "word_count": 2151,
       "outlinks": 7,
       "child_count": 0,
       "inbound_count": 1,
@@ -475,7 +475,7 @@
       ],
       "h1_count": 1,
       "h1": "Our Customer Reviews",
-      "word_count": 1490,
+      "word_count": 1679,
       "outlinks": 9,
       "child_count": 0,
       "inbound_count": 1,
@@ -504,7 +504,7 @@
       ],
       "h1_count": 1,
       "h1": "Terms & Conditions",
-      "word_count": 8042,
+      "word_count": 8231,
       "outlinks": 8,
       "child_count": 0,
       "inbound_count": 25,
@@ -512,16 +512,16 @@
       "was_redirected": true,
       "redirected_to": "https://www.lexairconditioning.com/terms-and-conditions",
       "inbound_links": [
-        "https://lexairconditioning.com/electrical-services/electrical-repair",
-        "https://lexairconditioning.com/",
-        "https://lexairconditioning.com/hvac-services",
-        "https://lexairconditioning.com/about-us/maintenance-plan",
-        "https://lexairconditioning.com/your-privacy-choices",
-        "https://lexairconditioning.com/terms-and-conditions",
-        "https://lexairconditioning.com/white-glove-rewards-terms-conditions",
-        "https://lexairconditioning.com/plumbing-services/plumbing-inspection",
         "https://lexairconditioning.com/plumbing-services",
-        "https://lexairconditioning.com/hvac-services/air-conditioning-maintenance"
+        "https://lexairconditioning.com/terms-and-conditions",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-repair",
+        "https://lexairconditioning.com/",
+        "https://lexairconditioning.com/about-us/maintenance-plan",
+        "https://lexairconditioning.com/plumbing-services/plumbing-repair",
+        "https://lexairconditioning.com/about-us/reviews",
+        "https://lexairconditioning.com/your-privacy-choices",
+        "https://lexairconditioning.com/hvac-services/heating-repair",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-installation"
       ]
     },
     {
@@ -542,7 +542,7 @@
       ],
       "h1_count": 1,
       "h1": "Privacy Policy",
-      "word_count": 8206,
+      "word_count": 8395,
       "outlinks": 10,
       "child_count": 0,
       "inbound_count": 25,
@@ -550,16 +550,16 @@
       "was_redirected": true,
       "redirected_to": "https://www.lexairconditioning.com/privacy-policy",
       "inbound_links": [
-        "https://lexairconditioning.com/electrical-services/electrical-repair",
-        "https://lexairconditioning.com/",
-        "https://lexairconditioning.com/hvac-services",
-        "https://lexairconditioning.com/about-us/maintenance-plan",
-        "https://lexairconditioning.com/your-privacy-choices",
-        "https://lexairconditioning.com/terms-and-conditions",
-        "https://lexairconditioning.com/white-glove-rewards-terms-conditions",
-        "https://lexairconditioning.com/plumbing-services/plumbing-inspection",
         "https://lexairconditioning.com/plumbing-services",
-        "https://lexairconditioning.com/hvac-services/air-conditioning-maintenance"
+        "https://lexairconditioning.com/terms-and-conditions",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-repair",
+        "https://lexairconditioning.com/",
+        "https://lexairconditioning.com/about-us/maintenance-plan",
+        "https://lexairconditioning.com/plumbing-services/plumbing-repair",
+        "https://lexairconditioning.com/about-us/reviews",
+        "https://lexairconditioning.com/your-privacy-choices",
+        "https://lexairconditioning.com/hvac-services/heating-repair",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-installation"
       ]
     },
     {
@@ -580,7 +580,7 @@
       ],
       "h1_count": 1,
       "h1": "All Service Offers Near Dallas-Fort Worth",
-      "word_count": 1607,
+      "word_count": 1796,
       "outlinks": 15,
       "child_count": 1,
       "inbound_count": 2,
@@ -588,8 +588,8 @@
       "was_redirected": true,
       "redirected_to": "https://www.lexairconditioning.com/offers",
       "inbound_links": [
-        "https://lexairconditioning.com/offers",
-        "https://lexairconditioning.com/"
+        "https://lexairconditioning.com/",
+        "https://lexairconditioning.com/offers"
       ]
     },
     {
@@ -610,7 +610,7 @@
       ],
       "h1_count": 1,
       "h1": "SEER Savings Calculator",
-      "word_count": 2764,
+      "word_count": 2953,
       "outlinks": 7,
       "child_count": 0,
       "inbound_count": 1,
@@ -639,7 +639,7 @@
       ],
       "h1_count": 1,
       "h1": "One Membership.Total Peace of Mind.",
-      "word_count": 3396,
+      "word_count": 3585,
       "outlinks": 9,
       "child_count": 1,
       "inbound_count": 3,
@@ -648,8 +648,8 @@
       "redirected_to": "https://www.lexairconditioning.com/white-glove-rewards",
       "inbound_links": [
         "https://lexairconditioning.com/white-glove-rewards",
-        "https://lexairconditioning.com/about-us/maintenance-plan",
-        "https://lexairconditioning.com/"
+        "https://lexairconditioning.com/",
+        "https://lexairconditioning.com/about-us/maintenance-plan"
       ]
     },
     {
@@ -677,16 +677,16 @@
       "was_redirected": false,
       "redirected_to": null,
       "inbound_links": [
-        "https://lexairconditioning.com/electrical-services/electrical-repair",
-        "https://lexairconditioning.com/",
-        "https://lexairconditioning.com/hvac-services",
-        "https://lexairconditioning.com/about-us/maintenance-plan",
-        "https://lexairconditioning.com/your-privacy-choices",
-        "https://lexairconditioning.com/terms-and-conditions",
-        "https://lexairconditioning.com/white-glove-rewards-terms-conditions",
-        "https://lexairconditioning.com/plumbing-services/plumbing-inspection",
         "https://lexairconditioning.com/plumbing-services",
-        "https://lexairconditioning.com/hvac-services/air-conditioning-maintenance"
+        "https://lexairconditioning.com/terms-and-conditions",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-repair",
+        "https://lexairconditioning.com/",
+        "https://lexairconditioning.com/about-us/maintenance-plan",
+        "https://lexairconditioning.com/plumbing-services/plumbing-repair",
+        "https://lexairconditioning.com/about-us/reviews",
+        "https://lexairconditioning.com/your-privacy-choices",
+        "https://lexairconditioning.com/hvac-services/heating-repair",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-installation"
       ]
     },
     {
@@ -715,16 +715,16 @@
       "was_redirected": true,
       "redirected_to": "https://www.lexairconditioning.com/your-privacy-choices",
       "inbound_links": [
-        "https://lexairconditioning.com/electrical-services/electrical-repair",
-        "https://lexairconditioning.com/",
-        "https://lexairconditioning.com/hvac-services",
-        "https://lexairconditioning.com/about-us/maintenance-plan",
-        "https://lexairconditioning.com/your-privacy-choices",
-        "https://lexairconditioning.com/terms-and-conditions",
-        "https://lexairconditioning.com/white-glove-rewards-terms-conditions",
-        "https://lexairconditioning.com/plumbing-services/plumbing-inspection",
         "https://lexairconditioning.com/plumbing-services",
-        "https://lexairconditioning.com/hvac-services/air-conditioning-maintenance"
+        "https://lexairconditioning.com/terms-and-conditions",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-repair",
+        "https://lexairconditioning.com/",
+        "https://lexairconditioning.com/about-us/maintenance-plan",
+        "https://lexairconditioning.com/plumbing-services/plumbing-repair",
+        "https://lexairconditioning.com/about-us/reviews",
+        "https://lexairconditioning.com/your-privacy-choices",
+        "https://lexairconditioning.com/hvac-services/heating-repair",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-installation"
       ]
     },
     {
@@ -745,7 +745,7 @@
       ],
       "h1_count": 1,
       "h1": "One Membership.Total Peace of Mind.",
-      "word_count": 3396,
+      "word_count": 3585,
       "outlinks": 9,
       "child_count": 0,
       "inbound_count": 11,
@@ -753,16 +753,16 @@
       "was_redirected": true,
       "redirected_to": "https://www.lexairconditioning.com/white-glove-rewards",
       "inbound_links": [
-        "https://lexairconditioning.com/hvac-services/heating-maintenance",
-        "https://lexairconditioning.com/electrical-services/electrical-repair",
-        "https://lexairconditioning.com/plumbing-services/plumbing-inspection",
-        "https://lexairconditioning.com/plumbing-services/plumbing-repair",
-        "https://lexairconditioning.com/hvac-services/air-conditioning-maintenance",
-        "https://lexairconditioning.com/hvac-services/air-conditioning-repair",
-        "https://lexairconditioning.com/hvac-services/air-conditioning-installation",
-        "https://lexairconditioning.com/electrical-services/electrical-installation",
         "https://lexairconditioning.com/hvac-services/heating-repair",
-        "https://lexairconditioning.com/plumbing-services/plumbing-installation"
+        "https://lexairconditioning.com/hvac-services/air-conditioning-installation",
+        "https://lexairconditioning.com/hvac-services/heating-installation",
+        "https://lexairconditioning.com/hvac-services/air-conditioning-repair",
+        "https://lexairconditioning.com/electrical-services/electrical-installation",
+        "https://lexairconditioning.com/plumbing-services/plumbing-repair",
+        "https://lexairconditioning.com/plumbing-services/plumbing-inspection",
+        "https://lexairconditioning.com/plumbing-services/plumbing-installation",
+        "https://lexairconditioning.com/electrical-services/electrical-repair",
+        "https://lexairconditioning.com/hvac-services/heating-maintenance"
       ]
     },
     {
@@ -783,7 +783,7 @@
       ],
       "h1_count": 1,
       "h1": "Contact Us",
-      "word_count": 1496,
+      "word_count": 1685,
       "outlinks": 11,
       "child_count": 0,
       "inbound_count": 1,
